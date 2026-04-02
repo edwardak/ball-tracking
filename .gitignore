@@ -1,0 +1,40 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Training / inference artifacts
+runs/
+output/
+
+# Large model weights and exports
+*.pt
+*.onnx
+*.engine
+
+# Generated media, archives and tables
+*.avi
+*.zip
+*.mp4
+*.mov
+*.csv
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Exclude training data directories
+data/
+valid/
+train/
+test/
